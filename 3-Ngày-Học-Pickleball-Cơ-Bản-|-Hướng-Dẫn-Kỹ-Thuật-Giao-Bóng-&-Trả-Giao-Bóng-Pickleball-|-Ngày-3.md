@@ -1,0 +1,3 @@
+Video này là phần cuối cùng của loạt video hướng dẫn kỹ thuật Pickleball cơ bản kéo dài 3 ngày. Trong video này, người hướng dẫn tập trung vào kỹ thuật giao bóng và trả giao bóng, hai kỹ thuật cơ bản quan trọng trong Pickleball. Người hướng dẫn giải thích cách cầm vợt, cách cầm bóng, và cách thực hiện động tác giao bóng và trả giao bóng. Họ cũng nhấn mạnh tầm quan trọng của việc giữ thẳng thân người và cách tiếp xúc với bóng bằng vợt. Cuối cùng, người hướng dẫn giới thiệu một số bài tập để giúp người mới bắt đầu cải thiện kỹ thuật giao bóng và trả giao bóng của họ.
+
+Nguồn: [https://youtu.be/jr0SgpBzJl0?si=QdHlc05n9OcOcr9g](https://youtu.be/jr0SgpBzJl0?si=QdHlc05n9OcOcr9g)
